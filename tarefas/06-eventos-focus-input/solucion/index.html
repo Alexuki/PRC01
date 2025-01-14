@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <label for="nome"> Cal é o teu nome?</label> <input id="nome" type="text" onfocus="myFunction(this)">
+    <br>
+    Cal é o teu apelido? <input type="text" onfocus="myFunction2(this)">
+
+    <p>Cando o campo do teu nome colle o foco cambia a cor de fondo do input.</p>
+
+    <script>
+        function myFunction(x) {
+            x.style.background = "yellow";
+        }
+
+        function myFunction2(x) {
+            x.style.background = "green";
+        }
+    </script>
+
+</body>
+
+</html>
