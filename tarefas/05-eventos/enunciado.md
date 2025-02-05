@@ -1,7 +1,7 @@
 # Enunciado
 Un cliente solicitamos crear un formulario que nos permita xerar un pequeno xogo de múltiplos de 3 para a rapazallada.
 
-O xogo consiste en que a web ten que proporcionar diferentes cinco numeros aleatorios e os usuarios ao pasar o rato por encima  do valor que pensan que é correcto, móstrase unha mensaxe indicando se acertou ou non.  
+O xogo consiste en que a web ten que proporcionar  cinco numeros diferentes e aleatorios.  Os usuarios ao pasar o rato por encima  do valor que pensan que é correcto, móstrase unha mensaxe indicando se acertou ou non.  
 
 Para desenvolver este proxecto tes que:
 1. Ao cargar a páxina a web ten que proporcionar cinco números  aleatorios. Cada vez que se carga a web esta suma será diferente. 
