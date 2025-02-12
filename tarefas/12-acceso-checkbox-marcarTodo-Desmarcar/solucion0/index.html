@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Checkbox de Verano</title>
+        <script src="funcions.js" type="text/javascript"></script>
+    </head>
+    <body>
+        <form action="" method="get">
+            <label for="verano">¿Te gusta el verano?</label>
+            <input type="checkbox" id="verano" name="verano" value="Si"/><br/>
+
+            <label for="invierno">¿Te gusta el invierno?</label>
+            <input type="checkbox" id="invierno" name="invierno" value="Si"/><br/>
+
+            <label for="primavera">¿Te gusta la primavera?</label>
+            <input type="checkbox" id="primavera" name="primavera" value="Si"/><br/>
+
+            <label for="otonio">¿Te gusta el otoño?</label>
+            <input type="checkbox" id="otonio" name="otonio" value="Si"/><br/>
+        </form>
+        
+        <button onclick="marcar()">Marcar Verano</button>
+        <button onclick="desmarcar()">Desmarcar Verano</button>
+        <button onclick="marcarTodo()">Marcar Todo</button>
+        <button onclick="desmarcarTodo()">Desmarcar Todo</button>
+    </body>
+</html>
