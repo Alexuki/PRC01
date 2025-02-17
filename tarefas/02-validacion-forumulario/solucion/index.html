@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UD 6</title>
+</head>
+<body>
+    <h2>Formulario de Usuario</h2>
+
+    <form id="userForm" action="somefile.php">
+        <label for="username">Nome de Usuario:</label>
+        <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Username"
+            pattern="[a-z]{1,15}"
+            required
+            title="O usuario únicamente admite letras minúsculas, cunha lonxitude de 1 a 15 caracteres. Por exemplo: manolo">
+        <span id="error" style="color: red;"></span> <!-- Mensaxe de erro -->
+        <br><br>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <!-- JavaScript -->
+    <script>
+        // Obter referencias ao formulario e ao campo de usuario
+        const form = document.getElementById('userForm');
+        const usernameInput = document.getElementById('username');
+        const errorSpan = document.getElementById('error');
+
+        // Validar ao enviar o formulario
+        form.addEventListener('submit', (event) => {
+            const usernameValue = usernameInput.value;
+            const usernamePattern = /^[a-z]{1,15}$/;
+
+            if (!usernamePattern.test(usernameValue)) {
+                // Mostrar unha mensaxe de erro personalizada
+                errorSpan.textContent = "O nome de usuario debe conter só letras minúsculas, entre 1 e 15 caracteres.";
+                // Previr o envío do formulario
+                event.preventDefault();
+            } else {
+                errorSpan.textContent = ""; // Limpar o erro se é válido
+            }
+        });
+
+        // Limpar a mensaxe de erro ao editar o campo
+        usernameInput.addEventListener('input', () => {
+            errorSpan.textContent = "";
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <label for="nome">Cal é o teu nome?</label> 
+    <input id="nome" type="text">
+    <br>
+    Cal é o teu apelido? 
+    <input id="apelido" type="text">
+
+    <p>Cando un campo colle o foco, a súa cor de fondo cambia; ao perder o foco, recupérase o fondo orixinal.</p>
+
+    <script>
+      // Cambia o fondo ao obter o foco
+      function changeBackgroundOnFocus(event) {
+          event.target.style.background = event.target.dataset.focusColor;
+      }
+
+      // Restaura o fondo ao perder o foco
+      function resetBackgroundOnBlur(event) {
+          event.target.style.background = ""; // Volver ao fondo por defecto
+      }
+
+      // Engade os listeners aos elementos
+      document.addEventListener("DOMContentLoaded", () => {
+          const nomeInput = document.getElementById("nome");
+          const apelidoInput = document.getElementById("apelido");
+
+          // Define as cores como data attributes
+          nomeInput.dataset.focusColor = "yellow";
+          apelidoInput.dataset.focusColor = "green";
+
+          // Engade os listeners para os eventos focus e blur
+          nomeInput.addEventListener("focus", changeBackgroundOnFocus);
+          nomeInput.addEventListener("blur", resetBackgroundOnBlur);
+
+          apelidoInput.addEventListener("focus", changeBackgroundOnFocus);
+          apelidoInput.addEventListener("blur", resetBackgroundOnBlur);
+      });
+    </script>
+  </body>
+</html>
