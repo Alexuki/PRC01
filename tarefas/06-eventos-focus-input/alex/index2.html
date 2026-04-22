@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <label for="nome"> Cal é o teu nome?</label>
+    <input id="nome" type="text"/>
+    <br>
+    Cal é o teu apelido?
+    <input type="text"/>
+
+    <p>Cando o campo do teu nome colle o foco cambia a cor de fondo do input.</p>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function(){
+            let iNome= document.getElementById("nome");
+            let iApelido = document.getElementsByTagName("input")[1];
+
+
+            //engadir os listeners
+            iNome.addEventListener("focus", function(){
+                this.style.background="yellow"; 
+            }); 
+            iNome.addEventListener("blur", function(){
+                this.style.background=""; 
+            }); 
+
+            iApelido.addEventListener("focus", function(){
+                this.style.background="green"; 
+            }); 
+            iApelido.addEventListener("blur", function(){
+                this.style.background=""; 
+            }); 
+
+        }); 
+
+    </script>
+
+</body>
+
+</html>

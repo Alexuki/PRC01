@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <label for="nome">Cal é o teu nome?</label> 
+    <input 
+      id="nome" 
+      type="text" 
+      onfocus="changeBackgroundOnFocus(this, 'yellow')" 
+      onblur="resetBackgroundOnBlur(this)">
+    <br>
+    Cal é o teu apelido? 
+    <input 
+      id="apelido" 
+      type="text" 
+      onfocus="changeBackgroundOnFocus(this, 'green')" 
+      onblur="resetBackgroundOnBlur(this)">
+
+    <p>Cando un campo colle o foco, a súa cor de fondo cambia; ao perder o foco, recupérase o fondo orixinal.</p>
+
+    <script>
+      // Cambia o fondo ao obter o foco
+      function changeBackgroundOnFocus(element, color) {
+          element.style.background = color;
+      }
+
+      // Restaura o fondo ao perder o foco
+      function resetBackgroundOnBlur(element) {
+          element.style.background = ""; // Volver ao fondo por defecto
+      }
+    </script>
+  </body>
+</html>

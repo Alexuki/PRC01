@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <label for="nome">Cal é o teu nome?</label> 
+    <input 
+      id="nome" 
+      type="text" >
+    <br>
+    Cal é o teu apelido? 
+    <input 
+      id="apelido" 
+      type="text">
+
+    <p>Cando un campo colle o foco, a súa cor de fondo cambia; ao perder o foco, recupérase o fondo orixinal.</p>
+
+    <script>
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+
+
+  function changeFondo(event){
+     if (event.target.style.background=="yellow"){
+        event.target.style.background="";
+    }else{
+        event.target.style.background="yellow";
+    }
+  }
+
+
+
+
+    let iNome= document.getElementById("nome"); 
+    let iApelido= document.getElementById("apelido");
+
+    iNome.addEventListener("focus", changeFondo);
+    iNome.addEventListener("blur", changeFondo);
+
+    iApelido.addEventListener("focus", changeFondo);
+    iApelido.addEventListener("blur",  changeFondo);
+
+
+});
+  
+
+
+
+
+
+    
+    </script>
+  </body>
+</html>
